@@ -1,0 +1,4 @@
+# Ignore all node_modules folders
+node_modules/
+# Ignore node_modules in subfolders
+**/node_modules/
